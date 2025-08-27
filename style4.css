@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: grey; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1cm
+}
+
+.title {
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.subtitle {
+    font-size: 25px;
+}
+
+.title,
+.subtitle {
+    margin: 10px;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1cm;
+}
+
+.container {
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px 10px black;
+    padding: 15px;
+    width: 60%;
+    height: auto;
+    gap: 10px;
+}
+
+.container__form {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+legend {
+    padding: 10px;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+fieldset {
+    width: 90%;
+    padding: 10px;
+    border: 4px solid;
+    border-radius: 10px;
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+.form__container1 {
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin: 0px 0px 10px 15px;
+}
+
+.form__options {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 10px 0px 0px 20px;
+}
+
+.form__dates {
+    width: 90%;
+    font-size: 15px;
+    padding: 2px;
+    color: rgb(0, 0, 0);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+}
+
+.form__dates:focus {
+    border-bottom: 2px solid;
+    outline: none;
+}
+
+.form__dates::placeholder {
+    color: black;
+    opacity: 70%;
+}
+
+.container__otheroptions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.networks {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    gap: 10px;
+}
+
+#redes {
+    border: 2px solid black;
+    border-radius: 50%;
+    padding: 10px;
+    transition: transform 0.3s ease-in;
+}
+
+#redes:hover {
+    transform: rotate(360deg) scale(1.2);
+}
+
+i {
+    font-size: 0.7cm;
+}
+
+.therms {
+    margin: 10px 0;
+    text-align: center;
+}
+
+.tyc {
+    color: blueviolet;
+}
+
+.send {
+    font-size: 20px;
+    padding: 8px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: transparent;
+    box-shadow: 0px 0px 5px black;
+    display: block;
+    margin: 0.5cm auto 0.2cm;
+    transition: transform 0.3s ease-in-out;
+}
+
+input[type="checkbox"] {
+    width: 1cm;
+    height: 15px;
+    border-radius: 10px;
+}
+
+.send:hover {
+    transform: scale(1.1);
+}
+
+.sig {
+    font-size: 22px;
+    text-decoration: none;
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.sig:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    gap: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}

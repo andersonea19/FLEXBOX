@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: grey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1cm
+}
+
+.title {
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.subtitle {
+    font-size: 25px;
+}
+
+.title,
+.subtitle {
+    margin: 10px;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5cm;
+}
+
+.contenedor {
+    width: 95%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px black;
+    display: flex;
+    gap: 10px;
+    flex-flow: row nowrap;
+    padding: 10px;
+    align-items: center;
+}
+
+.logo {
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+img {
+    width: 50%;
+    height: 20%;
+    border-radius: 50%;
+    filter: drop-shadow(0px 0px 10px black);
+}
+
+.logo__titulo {
+    font-weight: bolder;
+    font-size:1.8rem;
+    letter-spacing: 5px;
+}
+
+.barranav {
+    width: 55%;
+    height: auto;
+}
+
+.items {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: black;
+    font-weight: 600;
+}
+
+.buscar {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    gap: 0.5cm;
+}
+
+label {
+    font-size: 1.2rem;
+}
+
+input {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 70%;
+    font-size: 1rem;
+    padding: 7px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder {
+    color: black;
+    opacity: 60%;
+}
+
+.logueos {
+    width: 10%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.5cm;
+}
+
+.logueos i {
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+}
+
+.logueos__title {
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.sig {
+    font-size: 22px;
+    text-decoration: none;
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.sig:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    gap: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+
